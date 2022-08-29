@@ -1,1 +1,1 @@
-Welcome to the podcast-selector-blg wiki!
+> 幫助列表正建設中，未來會擴充~
